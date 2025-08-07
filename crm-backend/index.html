@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Client Dashboard - BSI Business Park</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>BSI Business Park - Client Dashboard</h1>
+    <button id="logoutBtn" class="logout-button">Logout</button>
+
+  </header>
+
+  <div class="container">
+
+    <!-- Add Client Form -->
+    <div id="client-form">
+      <h2>Add New Client</h2>
+      <!-- Search Field Added Here -->
+      <input type="text" id="searchInput" placeholder="Search..." style="margin-bottom: 15px; padding: 8px; width: 300px;" />
+
+      <form id="addClientForm">
+        <input type="text" id="SuiteNO" placeholder="SuiteNO" required />
+        <input type="text" id="companyName" placeholder="Company Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="number" placeholder="Phone Number" required />
+        <input type="number" id="amount" placeholder="Amount" />
+        <input type="number" id="amountDue" placeholder="Amount Due" />
+        <select id="paymentStatus" required>
+          <option value="Pending">Pending</option>
+          <option value="Paid">Paid</option>
+          <option value="Overdue">Overdue</option>
+        </select>
+        <button type="submit" class="add-client-btn">Add Client</button>
+      </form>
+    </div>
+
+    <!-- Client Table -->
+    <div class="client-table-section">
+      <h2>Client List</h2>
+      <table id="client-table">
+        <thead>
+          <tr>
+            <th>SuiteNO</th>
+            <th>Company</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Amount</th>
+            <th>Due</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="client-table-body">
+          <!-- Client rows inserted here via JavaScript -->
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
